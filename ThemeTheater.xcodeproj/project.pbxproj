@@ -91,7 +91,7 @@
 				BE14522162CF52CEB5B6DF70 /* ThemeTheater.entitlements */,
 				CB899DB77F64556B953F4E44 /* Core */,
 				306C7E96971B597C94814210 /* Features */,
-
+				FD9D1906BB6D5C0189F44AA2 /* App.swift */,
 			);
 			path = ThemeTheater;
 			sourceTree = "<group>";

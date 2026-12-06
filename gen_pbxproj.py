@@ -64,7 +64,7 @@ exam_children = group_children_for("ThemeTheater/Features/Examination")
 doc_children = group_children_for("ThemeTheater/Features/Doctor")
 rep_children = group_children_for("ThemeTheater/Features/Report")
 lib_children = group_children_for("ThemeTheater/Features/Library")
-top_children = group_children_for("TijianApp")
+top_children = group_children_for("ThemeTheater")
 
 PROJECT = uid("project")
 TARGET = uid("target")
