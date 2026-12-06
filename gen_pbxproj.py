@@ -49,6 +49,25 @@ INFO_REF = uid("file.info")
 ENT_REF = uid("file.entitlements")
 ASSETS_REF = uid("file.assets")
 ASSETS_BUILD = uid("build.assets")
+ICONS_REF = uid("file.icons")
+ICONS_BUILD = uid("build.icons")
+
+# 备用图标 PNG（App 内可切换）
+icons_dir = os.path.join(SRC, "Icons")
+icon_files = []
+if os.path.isdir(icons_dir):
+    for f in sorted(os.listdir(icons_dir)):
+        if f.lower().endswith(".png"):
+            icon_files.append(f)
+ICON_FILE_REFS = []
+ICON_BUILD_FILES = []
+ICON_GROUP_CHILDREN = []
+for f in icon_files:
+    fid = uid("iconfile:" + f)
+    bid = uid("iconbuild:" + f)
+    ICON_FILE_REFS.append(f'\t\t{fid} /* {f} */ = {{isa = PBXFileReference; lastKnownFileType = image.png; path = "{f}"; sourceTree = "<group>"; }};')
+    ICON_BUILD_FILES.append(f'\t\t{bid} /* {f} in Resources */ = {{isa = PBXBuildFile; fileRef = {fid} /* {f} */; }};')
+    ICON_GROUP_CHILDREN.append(f'\t\t\t\t{fid} /* {f} */,')
 
 def group_children_for(folder_rel):
     out = []
@@ -91,7 +110,8 @@ pbx = f'''// !$*UTF8*$!
 /* Begin PBXBuildFile section */
 {chr(10).join(PBX_BUILD_FILE)}
 \t\t{uid("build:Info.plist")} /* Info.plist in Resources */ = {{isa = PBXBuildFile; fileRef = {INFO_REF} /* Info.plist */; }};
-\t\t{ASSETS_BUILD} /* Assets.xcassets in Resources */ = {{isa = PBXBuildFile; fileRef = {ASSETS_REF} /* Assets.xcassets */; }};
+\t\t		{ASSETS_BUILD} /* Assets.xcassets in Resources */ = {{isa = PBXBuildFile; fileRef = {ASSETS_REF} /* Assets.xcassets */; }};
+{chr(10).join(ICON_BUILD_FILES)}
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -99,7 +119,8 @@ pbx = f'''// !$*UTF8*$!
 \t\t{PRODUCT_REF} /* ThemeTheater.app */ = {{isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThemeTheater.app; sourceTree = BUILT_PRODUCTS_DIR; }};
 \t\t{INFO_REF} /* Info.plist */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; }};
 \t\t{ENT_REF} /* ThemeTheater.entitlements */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ThemeTheater.entitlements; sourceTree = "<group>"; }};
-\t\t{ASSETS_REF} /* Assets.xcassets */ = {{isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; }};
+\t\t		{ASSETS_REF} /* Assets.xcassets */ = {{isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; }};
+{chr(10).join(ICON_FILE_REFS)}
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -134,12 +155,21 @@ pbx = f'''// !$*UTF8*$!
 \t\t\tchildren = (
 \t\t\t\t{INFO_REF} /* Info.plist */,
 \t\t\t\t{ASSETS_REF} /* Assets.xcassets */,
+\t\t\t\t{ICONS_REF} /* Icons */,
 \t\t\t\t{ENT_REF} /* ThemeTheater.entitlements */,
 \t\t\t\t{CORE_GROUP} /* Core */,
 \t\t\t\t{FEAT_GROUP} /* Features */,
 {chr(10).join(top_children)}
 \t\t\t);
 \t\t\tpath = ThemeTheater;
+\t\t\tsourceTree = "<group>";
+\t\t}};
+\t\t{ICONS_REF} /* Icons */ = {{
+\t\t\tisa = PBXGroup;
+\t\t\tchildren = (
+{chr(10).join(ICON_GROUP_CHILDREN)}
+\t\t\t);
+\t\t\tpath = Icons;
 \t\t\tsourceTree = "<group>";
 \t\t}};
 \t\t{CORE_GROUP} /* Core */ = {{
@@ -253,6 +283,7 @@ pbx = f'''// !$*UTF8*$!
 \t\t\tbuildActionMask = 2147483647;
 \t\t\tfiles = (
 \t\t\t\t{ASSETS_BUILD} /* Assets.xcassets in Resources */,
+{chr(10).join(ICON_BUILD_FILES)}
 \t\t\t);
 \t\t\trunOnlyForDeploymentPostprocessing = 0;
 \t\t}};

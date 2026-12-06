@@ -23,12 +23,19 @@
 		5183C66497FA5D8ABF706B64 /* VideoPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5491F657285D769DDFE9D6 /* VideoPipeline.swift */; };
 		5B4CDBDC94285635AC8BEF18 /* AppEntryGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift */; };
 		7B49AC3DF1AD54EFB10346C4 /* GameRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 499E220C068559C4BBFED721 /* GameRootView.swift */; };
+		61BA267EA90253369DF96F65 /* IconPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D88CC2C5295B65B9F5C27B /* IconPickerView.swift */; };
 		54B64E537D735651B38D42C6 /* IntegratedLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift */; };
 		3B5505D477455DCE80126EA4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F027DC44AF598D8126CA79 /* SettingsView.swift */; };
 		3C2F3B624BFE510CB918F5A9 /* ThemePlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143FA7A842A2520986B96BC9 /* ThemePlayView.swift */; };
 		0BF3FA82D5C250D8A12C7CFE /* WardrobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEB099F6D8475B2A81945E8A /* WardrobeView.swift */; };
 		3ECB3A6CD06A5EC5A0C6D9A5 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3081D2DA356557F18F4B5657 /* Info.plist */; };
-		60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E3A0B24696545FC1B746F5AA /* Assets.xcassets */; };
+				60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E3A0B24696545FC1B746F5AA /* Assets.xcassets */; };
+		6D61885EDEFA5BCBABC0ABFB /* Icon-amethyst.png in Resources */ = {isa = PBXBuildFile; fileRef = DFBECA42FA7C518CBAF453E6 /* Icon-amethyst.png */; };
+		0232513EA4F25601BC856489 /* Icon-crimson.png in Resources */ = {isa = PBXBuildFile; fileRef = 63157405557953A5A3B5C50B /* Icon-crimson.png */; };
+		35A78B84AF445E178DE85A25 /* Icon-emerald.png in Resources */ = {isa = PBXBuildFile; fileRef = 28847BAC0C755A32A367C1FE /* Icon-emerald.png */; };
+		F0A8E4598D9456BD9DECF247 /* Icon-obsidian.png in Resources */ = {isa = PBXBuildFile; fileRef = 3B059B9813F15611A823D2AF /* Icon-obsidian.png */; };
+		40556AB348B7528A93A26313 /* Icon-platinum.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FBEF13345785B23838A0D6E /* Icon-platinum.png */; };
+		F5916C1E3D665E5293FFA60D /* Icon-sapphire.png in Resources */ = {isa = PBXBuildFile; fileRef = 281762C7C8ED5D9ABC6E2393 /* Icon-sapphire.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -48,6 +55,7 @@
 		FA5491F657285D769DDFE9D6 /* VideoPipeline.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VideoPipeline.swift"; sourceTree = "<group>"; };
 		50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppEntryGateView.swift"; sourceTree = "<group>"; };
 		499E220C068559C4BBFED721 /* GameRootView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameRootView.swift"; sourceTree = "<group>"; };
+		67D88CC2C5295B65B9F5C27B /* IconPickerView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IconPickerView.swift"; sourceTree = "<group>"; };
 		D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IntegratedLibraryView.swift"; sourceTree = "<group>"; };
 		37F027DC44AF598D8126CA79 /* SettingsView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
 		143FA7A842A2520986B96BC9 /* ThemePlayView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThemePlayView.swift"; sourceTree = "<group>"; };
@@ -55,7 +63,13 @@
 		0BCEDEDB90D55173B67DE1A1 /* ThemeTheater.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThemeTheater.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3081D2DA356557F18F4B5657 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BE14522162CF52CEB5B6DF70 /* ThemeTheater.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ThemeTheater.entitlements; sourceTree = "<group>"; };
-		E3A0B24696545FC1B746F5AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+				E3A0B24696545FC1B746F5AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DFBECA42FA7C518CBAF453E6 /* Icon-amethyst.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-amethyst.png"; sourceTree = "<group>"; };
+		63157405557953A5A3B5C50B /* Icon-crimson.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-crimson.png"; sourceTree = "<group>"; };
+		28847BAC0C755A32A367C1FE /* Icon-emerald.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-emerald.png"; sourceTree = "<group>"; };
+		3B059B9813F15611A823D2AF /* Icon-obsidian.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-obsidian.png"; sourceTree = "<group>"; };
+		8FBEF13345785B23838A0D6E /* Icon-platinum.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-platinum.png"; sourceTree = "<group>"; };
+		281762C7C8ED5D9ABC6E2393 /* Icon-sapphire.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-sapphire.png"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,12 +104,26 @@
 			children = (
 				3081D2DA356557F18F4B5657 /* Info.plist */,
 				E3A0B24696545FC1B746F5AA /* Assets.xcassets */,
+				D40696645FB45CA4A2B611D0 /* Icons */,
 				BE14522162CF52CEB5B6DF70 /* ThemeTheater.entitlements */,
 				CB899DB77F64556B953F4E44 /* Core */,
 				306C7E96971B597C94814210 /* Features */,
 				FD9D1906BB6D5C0189F44AA2 /* App.swift */,
 			);
 			path = ThemeTheater;
+			sourceTree = "<group>";
+		};
+		D40696645FB45CA4A2B611D0 /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				DFBECA42FA7C518CBAF453E6 /* Icon-amethyst.png */,
+				63157405557953A5A3B5C50B /* Icon-crimson.png */,
+				28847BAC0C755A32A367C1FE /* Icon-emerald.png */,
+				3B059B9813F15611A823D2AF /* Icon-obsidian.png */,
+				8FBEF13345785B23838A0D6E /* Icon-platinum.png */,
+				281762C7C8ED5D9ABC6E2393 /* Icon-sapphire.png */,
+			);
+			path = Icons;
 			sourceTree = "<group>";
 		};
 		CB899DB77F64556B953F4E44 /* Core */ = {
@@ -127,6 +155,7 @@
 				76383F868D5C5EF1946DCE8B /* Library */,
 				50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift */,
 				499E220C068559C4BBFED721 /* GameRootView.swift */,
+				67D88CC2C5295B65B9F5C27B /* IconPickerView.swift */,
 				D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift */,
 				37F027DC44AF598D8126CA79 /* SettingsView.swift */,
 				143FA7A842A2520986B96BC9 /* ThemePlayView.swift */,
@@ -226,6 +255,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */,
+		6D61885EDEFA5BCBABC0ABFB /* Icon-amethyst.png in Resources */ = {isa = PBXBuildFile; fileRef = DFBECA42FA7C518CBAF453E6 /* Icon-amethyst.png */; };
+		0232513EA4F25601BC856489 /* Icon-crimson.png in Resources */ = {isa = PBXBuildFile; fileRef = 63157405557953A5A3B5C50B /* Icon-crimson.png */; };
+		35A78B84AF445E178DE85A25 /* Icon-emerald.png in Resources */ = {isa = PBXBuildFile; fileRef = 28847BAC0C755A32A367C1FE /* Icon-emerald.png */; };
+		F0A8E4598D9456BD9DECF247 /* Icon-obsidian.png in Resources */ = {isa = PBXBuildFile; fileRef = 3B059B9813F15611A823D2AF /* Icon-obsidian.png */; };
+		40556AB348B7528A93A26313 /* Icon-platinum.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FBEF13345785B23838A0D6E /* Icon-platinum.png */; };
+		F5916C1E3D665E5293FFA60D /* Icon-sapphire.png in Resources */ = {isa = PBXBuildFile; fileRef = 281762C7C8ED5D9ABC6E2393 /* Icon-sapphire.png */; };
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -252,6 +287,7 @@
 				5183C66497FA5D8ABF706B64 /* in Sources */,
 				5B4CDBDC94285635AC8BEF18 /* in Sources */,
 				7B49AC3DF1AD54EFB10346C4 /* in Sources */,
+				61BA267EA90253369DF96F65 /* in Sources */,
 				54B64E537D735651B38D42C6 /* in Sources */,
 				3B5505D477455DCE80126EA4 /* in Sources */,
 				3C2F3B624BFE510CB918F5A9 /* in Sources */,

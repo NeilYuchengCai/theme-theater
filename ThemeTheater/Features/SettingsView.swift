@@ -53,7 +53,8 @@ struct SettingsView: View {
         "衣着自定义与赌身卡牌玩法",
         "私密日记与节律报告",
         "定时提醒与每日签到",
-        "跨主题称号与结局图鉴"
+        "跨主题称号与结局图鉴",
+        "应用图标自由切换（6 款）"
     ]
 
     var body: some View {
@@ -66,6 +67,7 @@ struct SettingsView: View {
                         titleBlock
                         proCard
                         comparisonCard
+                        IconPickerView()
                         privilegeCard
                         footer
                     }
