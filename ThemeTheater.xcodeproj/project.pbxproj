@@ -255,12 +255,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */,
-		6D61885EDEFA5BCBABC0ABFB /* Icon-amethyst.png in Resources */ = {isa = PBXBuildFile; fileRef = DFBECA42FA7C518CBAF453E6 /* Icon-amethyst.png */; };
-		0232513EA4F25601BC856489 /* Icon-crimson.png in Resources */ = {isa = PBXBuildFile; fileRef = 63157405557953A5A3B5C50B /* Icon-crimson.png */; };
-		35A78B84AF445E178DE85A25 /* Icon-emerald.png in Resources */ = {isa = PBXBuildFile; fileRef = 28847BAC0C755A32A367C1FE /* Icon-emerald.png */; };
-		F0A8E4598D9456BD9DECF247 /* Icon-obsidian.png in Resources */ = {isa = PBXBuildFile; fileRef = 3B059B9813F15611A823D2AF /* Icon-obsidian.png */; };
-		40556AB348B7528A93A26313 /* Icon-platinum.png in Resources */ = {isa = PBXBuildFile; fileRef = 8FBEF13345785B23838A0D6E /* Icon-platinum.png */; };
-		F5916C1E3D665E5293FFA60D /* Icon-sapphire.png in Resources */ = {isa = PBXBuildFile; fileRef = 281762C7C8ED5D9ABC6E2393 /* Icon-sapphire.png */; };
+				6D61885EDEFA5BCBABC0ABFB /* Icon-amethyst.png in Resources */,
+				0232513EA4F25601BC856489 /* Icon-crimson.png in Resources */,
+				35A78B84AF445E178DE85A25 /* Icon-emerald.png in Resources */,
+				F0A8E4598D9456BD9DECF247 /* Icon-obsidian.png in Resources */,
+				40556AB348B7528A93A26313 /* Icon-platinum.png in Resources */,
+				F5916C1E3D665E5293FFA60D /* Icon-sapphire.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

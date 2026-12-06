@@ -283,7 +283,7 @@ pbx = f'''// !$*UTF8*$!
 \t\t\tbuildActionMask = 2147483647;
 \t\t\tfiles = (
 \t\t\t\t{ASSETS_BUILD} /* Assets.xcassets in Resources */,
-{chr(10).join(ICON_BUILD_FILES)}
+{chr(10).join(chr(9)*4 + uid('iconbuild:'+f) + ' /* ' + f + ' in Resources */,' for f in icon_files)}
 \t\t\t);
 \t\t\trunOnlyForDeploymentPostprocessing = 0;
 \t\t}};

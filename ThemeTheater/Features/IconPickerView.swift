@@ -16,12 +16,12 @@ struct IconPickerView: View {
     @State private var errorMessage = ""
 
     private let options: [IconOption] = [
-        IconOption(id: "__primary__", name: "曜黑", imageName: "Icon-obsidian", altName: nil),
-        IconOption(id: "Icon-crimson", name: "绯红", imageName: "Icon-crimson", altName: "Icon-crimson"),
-        IconOption(id: "Icon-sapphire", name: "靛蓝", imageName: "Icon-sapphire", altName: "Icon-sapphire"),
-        IconOption(id: "Icon-emerald", name: "翡翠", imageName: "Icon-emerald", altName: "Icon-emerald"),
-        IconOption(id: "Icon-amethyst", name: "紫晶", imageName: "Icon-amethyst", altName: "Icon-amethyst"),
-        IconOption(id: "Icon-platinum", name: "铂银", imageName: "Icon-platinum", altName: "Icon-platinum")
+        IconOption(id: "__primary__", name: "OBSIDIAN", imageName: "Icon-obsidian", altName: nil),
+        IconOption(id: "Icon-crimson", name: "CRIMSON", imageName: "Icon-crimson", altName: "Icon-crimson"),
+        IconOption(id: "Icon-sapphire", name: "SAPPHIRE", imageName: "Icon-sapphire", altName: "Icon-sapphire"),
+        IconOption(id: "Icon-emerald", name: "EMERALD", imageName: "Icon-emerald", altName: "Icon-emerald"),
+        IconOption(id: "Icon-amethyst", name: "AMETHYST", imageName: "Icon-amethyst", altName: "Icon-amethyst"),
+        IconOption(id: "Icon-platinum", name: "PLATINUM", imageName: "Icon-platinum", altName: "Icon-platinum")
     ]
 
     private func isCurrent(_ opt: IconOption) -> Bool {
