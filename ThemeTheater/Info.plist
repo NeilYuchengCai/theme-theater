@@ -16,22 +16,35 @@
 	<string>$(PRODUCT_NAME)</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
-	
 	<key>CFBundleShortVersionString</key>
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
 	<string>1</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
-	<key>UILaunchScreen</key>
-	<dict/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>用于拍摄主题游玩影像，全部加密保存在本机</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>用于进入应用时验证身份；进入后不再重复验证</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>用于录制主题游玩视频中的语音引导，全部加密保存在本机</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>仅用于导出影像到你自己的相册</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>仅用于导出影像到你自己的相册</string>
 	<key>UIApplicationSupportsMultipleScenes</key>
 	<false/>
+	<key>UIFileSharingEnabled</key>
+	<false/>
+	<key>UILaunchScreen</key>
+	<dict/>
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
-		<string>UIInterfaceOrientationLandscapeLeft</string>
-		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>UISupportedInterfaceOrientations~ipad</key>
 	<array>
@@ -39,26 +52,6 @@
 		<string>UIInterfaceOrientationPortraitUpsideDown</string>
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
-	</array>
-	<key>NSCameraUsageDescription</key>
-	<string>用于拍摄主题游玩影像，全部加密保存在本机</string>
-	<key>NSMicrophoneUsageDescription</key>
-	<string>用于录制主题游玩视频中的语音引导，全部加密保存在本机</string>
-	<key>NSPhotoLibraryUsageDescription</key>
-	<string>仅用于导出报告图片到你自己的相册</string>
-	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>仅用于导出报告图片到你自己的相册</string>
-	<key>NSFaceIDUsageDescription</key>
-	<string>用于进入应用时验证身份；进入后不再重复验证</string>
-	<key>UIFileSharingEnabled</key>
-	<false/>
-	<key>LSSupportsOpeningDocumentsInPlace</key>
-	<false/>
-	<key>ITSAppUsesNonExemptEncryption</key>
-	<false/>
-	
-			<key>UTTypeTagSpecification</key>
-		</dict>
 	</array>
 </dict>
 </plist>
