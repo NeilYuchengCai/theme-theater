@@ -185,6 +185,69 @@ final class GameEngine: ObservableObject {
         return s
     }
 
+    /// 剧情事件：完成指定轮数后触发，给出 2–3 个两难选择，改变属性并写入事件日志。
+    func pendingEvent(in sessionID: String) -> String? {
+        guard let s = sessions[sessionID],
+              let theme = ThemeCatalog.fullTheme(id: s.themeID),
+              !theme.eventPool.isEmpty else { return nil }
+        // 每完成 2 个任务触发一次事件；同一轮不重复
+        guard s.roundIndex > 0, s.roundIndex % 2 == 0 else { return nil }
+        let idx = Int(seededRank("event-\(s.roundIndex)", seed: s.seed) % UInt64(theme.eventPool.count))
+        return theme.eventPool[idx]
+    }
+
+    /// 选择剧情分支：0=服从 1=试探 2=抗拒，各自改变服从度/羞耻值/专属值。
+    @discardableResult
+    func chooseEvent(_ event: String, option: Int, in sessionID: String) -> PlaySession? {
+        guard var s = sessions[sessionID] else { return nil }
+        let tag = ["服从", "试探", "抗拒"][Swift.max(0, Swift.min(2, option))]
+        switch option {
+        case 0:
+            s.obedience = min(100, s.obedience + 9)
+            s.shame = min(100, s.shame + 5)
+            s.signatureValue = min(100, s.signatureValue + 6)
+        case 1:
+            s.obedience = max(0, s.obedience - 2)
+            s.shame = min(100, s.shame + 3)
+            s.signatureValue = min(100, s.signatureValue + 3)
+        default:
+            s.obedience = max(0, s.obedience - 8)
+            s.shame = max(0, s.shame - 2)
+            s.signatureValue = min(100, s.signatureValue + 5)
+        }
+        s.eventLog.append("\(event) · \(tag)")
+        lastEvent = "\(event) · \(tag)"
+        s.updatedAt = Date()
+        sessions[sessionID] = s
+        persist()
+        return s
+    }
+
+    /// 自动晋升判定：服从度与专属值同时达阈值则升位阶，无需手动点按钮。
+    @discardableResult
+    func evaluatePromotion(in sessionID: String) -> ( Bool, String) {
+        guard var s = sessions[sessionID],
+              let theme = ThemeCatalog.fullTheme(id: s.themeID) else { return (false, "") }
+        guard s.obedience >= 70 && s.signatureValue >= 70 else { return (false, "") }
+        guard s.rankIndex < theme.upRanks.count - 1 else { return (false, "") }
+        s.rankIndex += 1
+        s.obedience = 50
+        s.signatureValue = 50
+        s.roundIndex = 0
+        let newRank = theme.upRanks[s.rankIndex]
+        s.eventLog.append("晋升 → \(newRank)")
+        s.updatedAt = Date()
+        sessions[sessionID] = s
+        persist()
+        return (true, newRank)
+    }
+
+    /// 全裸判定：所有衣物已褪尽。
+    func isFullyNude(_ s: PlaySession) -> Bool {
+        let remaining = s.wardrobe.filter { $0.isWorn && !s.removedSlotIDs.contains($0.id) }
+        return remaining.isEmpty
+    }
+
     /// 按衣着层序褪下一层，返回被褪下的衣物名。
     @discardableResult
     func removeNextSlot(in sessionID: String) -> String? {

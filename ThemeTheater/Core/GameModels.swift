@@ -26,21 +26,20 @@ enum ThemeFamily: String, Codable, CaseIterable, Identifiable {
 }
 
 enum SceneLocation: String, Codable, CaseIterable {
-    case bedroom, corridor, optional
+    case bedroom, optional
     var displayName: String {
         switch self {
         case .bedroom: return "卧室"
-        case .corridor: return "楼道"
         case .optional: return "任选"
         }
     }
 }
 
 enum TaskKind: String, Codable, CaseIterable {
-    case pose, command, service, mood, wear, place, duty
+    case pose, command, service, mood, wear, place, duty, nude, nude
     var needsTimer: Bool {
         switch self {
-        case .pose, .mood, .place, .duty: return true
+        case .pose, .mood, .place, .duty, .nude: return true
         default: return false
         }
     }
@@ -59,7 +58,7 @@ struct GameTask: Codable, Identifiable, Hashable {
     var repeatable: Bool
     var needsTimer: Bool {
         switch kind {
-        case .pose, .mood, .place, .duty: return true
+        case .pose, .mood, .place, .duty, .nude: return true
         default: return false
         }
     }
