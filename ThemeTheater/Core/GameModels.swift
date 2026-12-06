@@ -36,7 +36,7 @@ enum SceneLocation: String, Codable, CaseIterable {
 }
 
 enum TaskKind: String, Codable, CaseIterable {
-    case pose, command, service, mood, wear, place, duty, nude, nude
+    case pose, command, service, mood, wear, place, duty, nude
     var needsTimer: Bool {
         switch self {
         case .pose, .mood, .place, .duty, .nude: return true
