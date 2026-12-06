@@ -28,7 +28,6 @@
 		0BF3FA82D5C250D8A12C7CFE /* WardrobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEB099F6D8475B2A81945E8A /* WardrobeView.swift */; };
 		3ECB3A6CD06A5EC5A0C6D9A5 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3081D2DA356557F18F4B5657 /* Info.plist */; };
 		60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E3A0B24696545FC1B746F5AA /* Assets.xcassets */; };
-		FC295B5A22A4558C8D57D6F4 /* doctor-config.json in Resources */ = {isa = PBXBuildFile; fileRef = 570E4DA6EC00525CAA0C8F71 /* doctor-config.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -55,7 +54,6 @@
 		3081D2DA356557F18F4B5657 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BE14522162CF52CEB5B6DF70 /* TijianApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TijianApp.entitlements; sourceTree = "<group>"; };
 		E3A0B24696545FC1B746F5AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		570E4DA6EC00525CAA0C8F71 /* doctor-config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = doctor-config.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,7 +88,6 @@
 			children = (
 				3081D2DA356557F18F4B5657 /* Info.plist */,
 				E3A0B24696545FC1B746F5AA /* Assets.xcassets */,
-				570E4DA6EC00525CAA0C8F71 /* doctor-config.json */,
 				BE14522162CF52CEB5B6DF70 /* TijianApp.entitlements */,
 				CB899DB77F64556B953F4E44 /* Core */,
 				306C7E96971B597C94814210 /* Features */,
@@ -210,7 +207,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */,
-				FC295B5A22A4558C8D57D6F4 /* doctor-config.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
