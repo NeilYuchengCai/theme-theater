@@ -98,7 +98,7 @@ pbx = f'''// !$*UTF8*$!
 {chr(10).join(PBX_FILE_REF)}
 \t\t{PRODUCT_REF} /* ThemeTheater.app */ = {{isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThemeTheater.app; sourceTree = BUILT_PRODUCTS_DIR; }};
 \t\t{INFO_REF} /* Info.plist */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; }};
-\t\t{ENT_REF} /* TijianApp.entitlements */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TijianApp.entitlements; sourceTree = "<group>"; }};
+\t\t{ENT_REF} /* ThemeTheater.entitlements */ = {{isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ThemeTheater.entitlements; sourceTree = "<group>"; }};
 \t\t{ASSETS_REF} /* Assets.xcassets */ = {{isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; }};
 /* End PBXFileReference section */
 
@@ -134,12 +134,12 @@ pbx = f'''// !$*UTF8*$!
 \t\t\tchildren = (
 \t\t\t\t{INFO_REF} /* Info.plist */,
 \t\t\t\t{ASSETS_REF} /* Assets.xcassets */,
-\t\t\t\t{ENT_REF} /* TijianApp.entitlements */,
+\t\t\t\t{ENT_REF} /* ThemeTheater.entitlements */,
 \t\t\t\t{CORE_GROUP} /* Core */,
 \t\t\t\t{FEAT_GROUP} /* Features */,
 {chr(10).join(top_children)}
 \t\t\t);
-\t\t\tpath = TijianApp;
+\t\t\tpath = ThemeTheater;
 \t\t\tsourceTree = "<group>";
 \t\t}};
 \t\t{CORE_GROUP} /* Core */ = {{

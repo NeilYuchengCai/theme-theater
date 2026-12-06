@@ -52,7 +52,7 @@
 		FEB099F6D8475B2A81945E8A /* WardrobeView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WardrobeView.swift"; sourceTree = "<group>"; };
 		0BCEDEDB90D55173B67DE1A1 /* ThemeTheater.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThemeTheater.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3081D2DA356557F18F4B5657 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		BE14522162CF52CEB5B6DF70 /* TijianApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TijianApp.entitlements; sourceTree = "<group>"; };
+		BE14522162CF52CEB5B6DF70 /* ThemeTheater.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ThemeTheater.entitlements; sourceTree = "<group>"; };
 		E3A0B24696545FC1B746F5AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -88,12 +88,12 @@
 			children = (
 				3081D2DA356557F18F4B5657 /* Info.plist */,
 				E3A0B24696545FC1B746F5AA /* Assets.xcassets */,
-				BE14522162CF52CEB5B6DF70 /* TijianApp.entitlements */,
+				BE14522162CF52CEB5B6DF70 /* ThemeTheater.entitlements */,
 				CB899DB77F64556B953F4E44 /* Core */,
 				306C7E96971B597C94814210 /* Features */,
 
 			);
-			path = TijianApp;
+			path = ThemeTheater;
 			sourceTree = "<group>";
 		};
 		CB899DB77F64556B953F4E44 /* Core */ = {
