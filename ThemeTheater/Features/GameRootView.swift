@@ -1,7 +1,7 @@
 import SwiftUI
 
 enum GamePhase {
-    case entryGate, home, play, library
+    case entryGate, home, play, library, settings
 }
 
 /// 新版根视图：只在 App 启动时验证一次，进入后不再做任何密码。
@@ -23,15 +23,18 @@ struct GameRootView: View {
             case .home:
                 GameHomeView(
                     onPlay: { theme in showTheme = theme },
-                    onLibrary: { withAnimation { phase = .library } }
+                    onLibrary: { withAnimation { phase = .library } },
+                    onSettings: { phase = .settings }
                 )
+            case .settings:
+                SettingsView(onDismiss: { withAnimation { phase = .home } })
             case .play:
                 if let theme = showTheme {
                     ThemePlayView(theme: theme, onExit: {
                         withAnimation { phase = .home; showTheme = nil }
                     })
                 } else {
-                    GameHomeView(onPlay: { _ in }, onLibrary: { phase = .library })
+                    GameHomeView(onPlay: { _ in }, onLibrary: { phase = .library }, onSettings: { phase = .settings })
                 }
             case .library:
                 IntegratedLibraryView(onExit: { withAnimation { phase = .home } })
@@ -47,6 +50,7 @@ struct GameHomeView: View {
     @EnvironmentObject var engine: GameEngine
     let onPlay: (ThemeDefinition) -> Void
     let onLibrary: () -> Void
+    let onSettings: () -> Void
     @State private var selectedFamily: ThemeFamily = .hierarchy
     @State private var showWardrobe = false
 
@@ -65,7 +69,7 @@ struct GameHomeView: View {
             .navigationTitle("主题剧场")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItemGroup(placement: .navigationBarTrailing) {
                     Button {
                         showWardrobe = true
                     } label: {
@@ -73,6 +77,11 @@ struct GameHomeView: View {
                             .foregroundColor(Theme.accent)
                     }
                     .accessibilityLabel("设置衣着清单")
+                    Button(action: onSettings) {
+                        Image(systemName: "gearshape.fill")
+                            .foregroundColor(Theme.accent)
+                    }
+                    .accessibilityLabel("打开设置")
                 }
             }
             .sheet(isPresented: $showWardrobe) {

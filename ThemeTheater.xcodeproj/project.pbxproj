@@ -24,6 +24,7 @@
 		5B4CDBDC94285635AC8BEF18 /* AppEntryGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift */; };
 		7B49AC3DF1AD54EFB10346C4 /* GameRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 499E220C068559C4BBFED721 /* GameRootView.swift */; };
 		54B64E537D735651B38D42C6 /* IntegratedLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift */; };
+		3B5505D477455DCE80126EA4 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F027DC44AF598D8126CA79 /* SettingsView.swift */; };
 		3C2F3B624BFE510CB918F5A9 /* ThemePlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143FA7A842A2520986B96BC9 /* ThemePlayView.swift */; };
 		0BF3FA82D5C250D8A12C7CFE /* WardrobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEB099F6D8475B2A81945E8A /* WardrobeView.swift */; };
 		3ECB3A6CD06A5EC5A0C6D9A5 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3081D2DA356557F18F4B5657 /* Info.plist */; };
@@ -48,6 +49,7 @@
 		50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppEntryGateView.swift"; sourceTree = "<group>"; };
 		499E220C068559C4BBFED721 /* GameRootView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameRootView.swift"; sourceTree = "<group>"; };
 		D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IntegratedLibraryView.swift"; sourceTree = "<group>"; };
+		37F027DC44AF598D8126CA79 /* SettingsView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
 		143FA7A842A2520986B96BC9 /* ThemePlayView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThemePlayView.swift"; sourceTree = "<group>"; };
 		FEB099F6D8475B2A81945E8A /* WardrobeView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WardrobeView.swift"; sourceTree = "<group>"; };
 		0BCEDEDB90D55173B67DE1A1 /* ThemeTheater.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThemeTheater.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -126,6 +128,7 @@
 				50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift */,
 				499E220C068559C4BBFED721 /* GameRootView.swift */,
 				D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift */,
+				37F027DC44AF598D8126CA79 /* SettingsView.swift */,
 				143FA7A842A2520986B96BC9 /* ThemePlayView.swift */,
 				FEB099F6D8475B2A81945E8A /* WardrobeView.swift */,
 			);
@@ -250,6 +253,7 @@
 				5B4CDBDC94285635AC8BEF18 /* in Sources */,
 				7B49AC3DF1AD54EFB10346C4 /* in Sources */,
 				54B64E537D735651B38D42C6 /* in Sources */,
+				3B5505D477455DCE80126EA4 /* in Sources */,
 				3C2F3B624BFE510CB918F5A9 /* in Sources */,
 				0BF3FA82D5C250D8A12C7CFE /* in Sources */,
 			);
