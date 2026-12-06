@@ -1,0 +1,362 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DEDFC55A70FC5F8F9394F412 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD9D1906BB6D5C0189F44AA2 /* App.swift */; };
+		15C8A242A5815269A8850E57 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B5867E938A9532AB2DBB2DC /* AuthManager.swift */; };
+		7E624416E52A5D2388774B09 /* CryptoManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BF58D1B855A52BBA0B3F1B3 /* CryptoManager.swift */; };
+		71225E65D5D7537EB084A72B /* EncryptedResourceLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED3691F00945A988C804FD2 /* EncryptedResourceLoader.swift */; };
+		F0B5DDFA015855CD9120F1D7 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78C0C5912141574085119CDF /* GameEngine.swift */; };
+		D917B1DD6F025A74AE6C584B /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDA041C1AB95D46ACF0281B /* GameModels.swift */; };
+		ED411A9B8FE65C29B1B16A2E /* GuidanceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA7ED4E997ED5C82978D5CA3 /* GuidanceManager.swift */; };
+		A516E0813F9555ABAF3241A2 /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32519CE5DE25B0EAAE3503D /* KeychainManager.swift */; };
+		4D413A37BCE558ECB5DCF18B /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8835D1454D1529D87E539CC /* Models.swift */; };
+		60C6E88DD2F0537D94D15962 /* StorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC18EA5949B4535C8937E994 /* StorageManager.swift */; };
+		F560DBC926C7535EBFA74C80 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF1DF32C423572DB1E1B177 /* Theme.swift */; };
+		6D1AD9935BBF5026B1DBB828 /* ThemeCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44BE21E4D4935226B351DC7A /* ThemeCatalog.swift */; };
+		01F71970B50B50E39C7252EE /* ThemeCatalogMore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941F2D852F9557A4928E5377 /* ThemeCatalogMore.swift */; };
+		5183C66497FA5D8ABF706B64 /* VideoPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5491F657285D769DDFE9D6 /* VideoPipeline.swift */; };
+		5B4CDBDC94285635AC8BEF18 /* AppEntryGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift */; };
+		7B49AC3DF1AD54EFB10346C4 /* GameRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 499E220C068559C4BBFED721 /* GameRootView.swift */; };
+		54B64E537D735651B38D42C6 /* IntegratedLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift */; };
+		3C2F3B624BFE510CB918F5A9 /* ThemePlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143FA7A842A2520986B96BC9 /* ThemePlayView.swift */; };
+		0BF3FA82D5C250D8A12C7CFE /* WardrobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEB099F6D8475B2A81945E8A /* WardrobeView.swift */; };
+		3ECB3A6CD06A5EC5A0C6D9A5 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3081D2DA356557F18F4B5657 /* Info.plist */; };
+		60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E3A0B24696545FC1B746F5AA /* Assets.xcassets */; };
+		FC295B5A22A4558C8D57D6F4 /* doctor-config.json in Resources */ = {isa = PBXBuildFile; fileRef = 570E4DA6EC00525CAA0C8F71 /* doctor-config.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FD9D1906BB6D5C0189F44AA2 /* App.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App.swift"; sourceTree = "<group>"; };
+		0B5867E938A9532AB2DBB2DC /* AuthManager.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthManager.swift"; sourceTree = "<group>"; };
+		6BF58D1B855A52BBA0B3F1B3 /* CryptoManager.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CryptoManager.swift"; sourceTree = "<group>"; };
+		5ED3691F00945A988C804FD2 /* EncryptedResourceLoader.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EncryptedResourceLoader.swift"; sourceTree = "<group>"; };
+		78C0C5912141574085119CDF /* GameEngine.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameEngine.swift"; sourceTree = "<group>"; };
+		3FDA041C1AB95D46ACF0281B /* GameModels.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameModels.swift"; sourceTree = "<group>"; };
+		EA7ED4E997ED5C82978D5CA3 /* GuidanceManager.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GuidanceManager.swift"; sourceTree = "<group>"; };
+		F32519CE5DE25B0EAAE3503D /* KeychainManager.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainManager.swift"; sourceTree = "<group>"; };
+		B8835D1454D1529D87E539CC /* Models.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		BC18EA5949B4535C8937E994 /* StorageManager.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StorageManager.swift"; sourceTree = "<group>"; };
+		AEF1DF32C423572DB1E1B177 /* Theme.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		44BE21E4D4935226B351DC7A /* ThemeCatalog.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThemeCatalog.swift"; sourceTree = "<group>"; };
+		941F2D852F9557A4928E5377 /* ThemeCatalogMore.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThemeCatalogMore.swift"; sourceTree = "<group>"; };
+		FA5491F657285D769DDFE9D6 /* VideoPipeline.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VideoPipeline.swift"; sourceTree = "<group>"; };
+		50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppEntryGateView.swift"; sourceTree = "<group>"; };
+		499E220C068559C4BBFED721 /* GameRootView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameRootView.swift"; sourceTree = "<group>"; };
+		D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IntegratedLibraryView.swift"; sourceTree = "<group>"; };
+		143FA7A842A2520986B96BC9 /* ThemePlayView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThemePlayView.swift"; sourceTree = "<group>"; };
+		FEB099F6D8475B2A81945E8A /* WardrobeView.swift in Sources */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WardrobeView.swift"; sourceTree = "<group>"; };
+		0BCEDEDB90D55173B67DE1A1 /* ThemeTheater.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThemeTheater.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3081D2DA356557F18F4B5657 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BE14522162CF52CEB5B6DF70 /* TijianApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TijianApp.entitlements; sourceTree = "<group>"; };
+		E3A0B24696545FC1B746F5AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		570E4DA6EC00525CAA0C8F71 /* doctor-config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = doctor-config.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CEEA3B427A4A573B9146B22F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6C0072AF6EE65E87945931C0 = {
+			isa = PBXGroup;
+			children = (
+				08851E5B39015294A8C5000B /* ThemeTheater */,
+				DA3461EB73E954DF82BDA7C7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DA3461EB73E954DF82BDA7C7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0BCEDEDB90D55173B67DE1A1 /* ThemeTheater.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		08851E5B39015294A8C5000B /* ThemeTheater */ = {
+			isa = PBXGroup;
+			children = (
+				3081D2DA356557F18F4B5657 /* Info.plist */,
+				E3A0B24696545FC1B746F5AA /* Assets.xcassets */,
+				570E4DA6EC00525CAA0C8F71 /* doctor-config.json */,
+				BE14522162CF52CEB5B6DF70 /* TijianApp.entitlements */,
+				CB899DB77F64556B953F4E44 /* Core */,
+				306C7E96971B597C94814210 /* Features */,
+
+			);
+			path = TijianApp;
+			sourceTree = "<group>";
+		};
+		CB899DB77F64556B953F4E44 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		306C7E96971B597C94814210 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				017018A833E455F38CB5A78F /* Examination */,
+				4D2AD7F3E5F152A58A8D19B5 /* Doctor */,
+				10AA2479CADF5887B94AD4F8 /* Report */,
+				76383F868D5C5EF1946DCE8B /* Library */,
+
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		017018A833E455F38CB5A78F /* Examination */ = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			path = Examination;
+			sourceTree = "<group>";
+		};
+		4D2AD7F3E5F152A58A8D19B5 /* Doctor */ = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			path = Doctor;
+			sourceTree = "<group>";
+		};
+		10AA2479CADF5887B94AD4F8 /* Report */ = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			path = Report;
+			sourceTree = "<group>";
+		};
+		76383F868D5C5EF1946DCE8B /* Library */ = {
+			isa = PBXGroup;
+			children = (
+
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B03589EC1135B7E851AE8DE /* ThemeTheater */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 294EE8F7CB375B5F962BD4E4 /* Build configuration list for PBXNativeTarget "TijianApp" */;
+			buildPhases = (
+				C3F9B41684EE592E8D38D451 /* Sources */,
+				CEEA3B427A4A573B9146B22F /* Frameworks */,
+				0C2B326DFECF5002B567C605 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ThemeTheater;
+			productName = ThemeTheater;
+			productReference = 0BCEDEDB90D55173B67DE1A1 /* ThemeTheater.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7EAE1AEA91E25C1CBC216077 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1B03589EC1135B7E851AE8DE = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F395D15DE8BA55358CC1C6D4 /* Build configuration list for PBXProject "TijianApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6C0072AF6EE65E87945931C0;
+			productRefGroup = DA3461EB73E954DF82BDA7C7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B03589EC1135B7E851AE8DE /* ThemeTheater */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0C2B326DFECF5002B567C605 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60BDF24AFE755DB3AE6DBBA9 /* Assets.xcassets in Resources */,
+				FC295B5A22A4558C8D57D6F4 /* doctor-config.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C3F9B41684EE592E8D38D451 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEDFC55A70FC5F8F9394F412 /* in Sources */,
+				15C8A242A5815269A8850E57 /* in Sources */,
+				7E624416E52A5D2388774B09 /* in Sources */,
+				71225E65D5D7537EB084A72B /* in Sources */,
+				F0B5DDFA015855CD9120F1D7 /* in Sources */,
+				D917B1DD6F025A74AE6C584B /* in Sources */,
+				ED411A9B8FE65C29B1B16A2E /* in Sources */,
+				A516E0813F9555ABAF3241A2 /* in Sources */,
+				4D413A37BCE558ECB5DCF18B /* in Sources */,
+				60C6E88DD2F0537D94D15962 /* in Sources */,
+				F560DBC926C7535EBFA74C80 /* in Sources */,
+				6D1AD9935BBF5026B1DBB828 /* in Sources */,
+				01F71970B50B50E39C7252EE /* in Sources */,
+				5183C66497FA5D8ABF706B64 /* in Sources */,
+				5B4CDBDC94285635AC8BEF18 /* in Sources */,
+				7B49AC3DF1AD54EFB10346C4 /* in Sources */,
+				54B64E537D735651B38D42C6 /* in Sources */,
+				3C2F3B624BFE510CB918F5A9 /* in Sources */,
+				0BF3FA82D5C250D8A12C7CFE /* in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F3AD93A9939D5AFB82C85A60 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3A48717CC92252A793CC4F30 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9C0444312C395429BAD82BF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TijianApp/TijianApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TijianApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.themetheater.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9A21023092D758AA9C77D3EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TijianApp/TijianApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TijianApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.local.themetheater.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F395D15DE8BA55358CC1C6D4 /* Build configuration list for PBXProject "TijianApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3AD93A9939D5AFB82C85A60 /* Debug */,
+				3A48717CC92252A793CC4F30 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		294EE8F7CB375B5F962BD4E4 /* Build configuration list for PBXNativeTarget "TijianApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C0444312C395429BAD82BF1 /* Debug */,
+				9A21023092D758AA9C77D3EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7EAE1AEA91E25C1CBC216077 /* Project object */;
+}
