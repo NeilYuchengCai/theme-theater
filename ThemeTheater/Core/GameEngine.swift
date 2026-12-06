@@ -210,9 +210,9 @@ final class GameEngine: ObservableObject {
         persist()
     }
 
-    func setDepth(_ depth: Int, in sessionID: String, max: Int) {
+    func setDepth(_ depth: Int, in sessionID: String, maxDepth: Int) {
         guard var s = sessions[sessionID] else { return }
-        s.depth = max(0, min(max, depth))
+        s.depth = Swift.max(0, Swift.min(maxDepth, depth))
         sessions[sessionID] = s
         persist()
     }

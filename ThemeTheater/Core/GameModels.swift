@@ -57,7 +57,13 @@ struct GameTask: Codable, Identifiable, Hashable {
     var minRank: Int
     var photoCount: Int
     var repeatable: Bool
-    var estimatedMinutes: Int { max(1, Int(ceil(Double(holdSeconds) / 60.0))) }
+    var needsTimer: Bool {
+        switch kind {
+        case .pose, .mood, .place, .duty: return true
+        default: return false
+        }
+    }
+    var estimatedMinutes: Int { Swift.max(1, Int(ceil(Double(holdSeconds) / 60.0))) }
 }
 
 struct WardrobeSlot: Codable, Identifiable, Hashable {
