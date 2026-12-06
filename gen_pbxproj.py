@@ -58,12 +58,12 @@ def group_children_for(folder_rel):
             out.append(f'\t\t\t\t{uid("file:" + s)} /* {os.path.basename(s)} */,')
     return out
 
-feat_root_children = group_children_for("TijianApp/Features")
-core_children = group_children_for("TijianApp/Core")
-exam_children = group_children_for("TijianApp/Features/Examination")
-doc_children = group_children_for("TijianApp/Features/Doctor")
-rep_children = group_children_for("TijianApp/Features/Report")
-lib_children = group_children_for("TijianApp/Features/Library")
+feat_root_children = group_children_for("ThemeTheater/Features")
+core_children = group_children_for("ThemeTheater/Core")
+exam_children = group_children_for("ThemeTheater/Features/Examination")
+doc_children = group_children_for("ThemeTheater/Features/Doctor")
+rep_children = group_children_for("ThemeTheater/Features/Report")
+lib_children = group_children_for("ThemeTheater/Features/Library")
 top_children = group_children_for("TijianApp")
 
 PROJECT = uid("project")

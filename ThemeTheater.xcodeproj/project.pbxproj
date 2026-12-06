@@ -99,7 +99,19 @@
 		CB899DB77F64556B953F4E44 /* Core */ = {
 			isa = PBXGroup;
 			children = (
-
+				0B5867E938A9532AB2DBB2DC /* AuthManager.swift */,
+				6BF58D1B855A52BBA0B3F1B3 /* CryptoManager.swift */,
+				5ED3691F00945A988C804FD2 /* EncryptedResourceLoader.swift */,
+				78C0C5912141574085119CDF /* GameEngine.swift */,
+				3FDA041C1AB95D46ACF0281B /* GameModels.swift */,
+				EA7ED4E997ED5C82978D5CA3 /* GuidanceManager.swift */,
+				F32519CE5DE25B0EAAE3503D /* KeychainManager.swift */,
+				B8835D1454D1529D87E539CC /* Models.swift */,
+				BC18EA5949B4535C8937E994 /* StorageManager.swift */,
+				AEF1DF32C423572DB1E1B177 /* Theme.swift */,
+				44BE21E4D4935226B351DC7A /* ThemeCatalog.swift */,
+				941F2D852F9557A4928E5377 /* ThemeCatalogMore.swift */,
+				FA5491F657285D769DDFE9D6 /* VideoPipeline.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -111,7 +123,11 @@
 				4D2AD7F3E5F152A58A8D19B5 /* Doctor */,
 				10AA2479CADF5887B94AD4F8 /* Report */,
 				76383F868D5C5EF1946DCE8B /* Library */,
-
+				50000DC22D3F527E8EFCFD82 /* AppEntryGateView.swift */,
+				499E220C068559C4BBFED721 /* GameRootView.swift */,
+				D145C39B1BEB5C5394991305 /* IntegratedLibraryView.swift */,
+				143FA7A842A2520986B96BC9 /* ThemePlayView.swift */,
+				FEB099F6D8475B2A81945E8A /* WardrobeView.swift */,
 			);
 			path = Features;
 			sourceTree = "<group>";
