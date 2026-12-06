@@ -84,15 +84,12 @@ struct IconPickerView: View {
     }
 
     private func switchIcon(_ opt: IconOption) {
-        guard UIApplication.shared.supportsAlternateIcons else {
-            errorMessage = "当前系统不支持切换图标"
-            showError = true
-            return
-        }
+        // 注意：supportsAlternateIcons 在模拟器上恒为 false，但真机装签名 App 后为 true。
+        // 这里不预先拦截，直接调用 setAlternateIconName，由系统给出真实结果。
         UIApplication.shared.setAlternateIconName(opt.altName) { error in
             DispatchQueue.main.async {
                 if let error = error {
-                    errorMessage = error.localizedDescription
+                    errorMessage = "切换失败：\(error.localizedDescription)\n请在真机（非模拟器）使用，并确保 App 已签名安装。"
                     showError = true
                 } else {
                     currentAlt = opt.altName

@@ -22,9 +22,12 @@ struct GameRootView: View {
                 }
             case .home:
                 GameHomeView(
-                    onPlay: { theme in showTheme = theme },
+                    onPlay: { theme in
+                        showTheme = theme
+                        withAnimation { phase = .play }
+                    },
                     onLibrary: { withAnimation { phase = .library } },
-                    onSettings: { phase = .settings }
+                    onSettings: { withAnimation { phase = .settings } }
                 )
             case .settings:
                 SettingsView(onDismiss: { withAnimation { phase = .home } })
