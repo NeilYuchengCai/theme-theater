@@ -256,13 +256,20 @@ final class GameEngine: ObservableObject {
 
     /// 三级相册：族 → 主题 → 时间戳。
     func hierarchy() -> [(family: ThemeFamily, themes: [(theme: ThemeDefinition, albums: [PlayAlbum])])] {
-        ThemeFamily.allCases.compactMap { family in
-            let themes = ThemeCatalog.complete.filter { $0.family == family }.compactMap { theme -> (ThemeDefinition, [PlayAlbum])? in
+        var result: [(family: ThemeFamily, themes: [(theme: ThemeDefinition, albums: [PlayAlbum])])] = []
+        for family in ThemeFamily.allCases {
+            var themeRows: [(theme: ThemeDefinition, albums: [PlayAlbum])] = []
+            for theme in ThemeCatalog.complete where theme.family == family {
                 let items = self.albums(familyID: family.rawValue, themeID: theme.id)
-                return items.isEmpty ? nil : (theme, items)
+                if !items.isEmpty {
+                    themeRows.append((theme: theme, albums: items))
+                }
             }
-            return themes.isEmpty ? nil : (family, themes)
+            if !themeRows.isEmpty {
+                result.append((family: family, themes: themeRows))
+            }
         }
+        return result
     }
 
     /// 删除相册：销毁数据密钥 + 覆写文件 + 级联移除索引（加密擦除）。
